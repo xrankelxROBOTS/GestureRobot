@@ -1,0 +1,6 @@
+# OpenCV przychodzi razem z mediapipe (opencv-contrib-python).
+# NIE instalujcie dodatkowo opencv-python — dwa pakiety cv2 się gryzą.
+mediapipe>=0.10.30,<2
+xarm-python-sdk>=1.16
+numpy
+pytest
